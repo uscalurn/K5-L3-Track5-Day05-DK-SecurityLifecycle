@@ -41,5 +41,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @nguyenvantung04
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Tổng hợp kết quả các ngày 2, 3, 4 và 5 để hoàn thiện `capstone/van-hanh/charter-v0.md` (đủ 4 mục: Vai trò/RACI, Glossary & catalog, Lineage & chất lượng dữ liệu, Phân loại/truy cập/vòng đời), đối chiếu chéo chức danh Owner của các CDE và hoàn thiện phiếu tự kiểm `capstone/checkpoint-1.md`.
+- Điều học được: Một Data Governance Charter chỉ có giá trị khi kết nối xuyên suốt từ quyền quyết định (RACI), ngữ nghĩa (Catalog), kiểm soát chất lượng (DQ/Lineage) đến bảo mật và vòng đời dữ liệu, đồng thời chức danh Owner nghiệp vụ phải nhất quán qua mọi tài liệu.

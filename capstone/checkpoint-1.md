@@ -1,4 +1,4 @@
-# Checkpoint 1 · Data Governance Charter · Nhóm …
+# Checkpoint 1 · Data Governance Charter · Nhóm DK
 
 > Phiếu tự kiểm trước khi nộp Checkpoint 1 (20% điểm khóa học). Mỗi dòng: đường dẫn tới bằng chứng trong fork của nhóm
 > (fork Ngày 2, 3, 4 hoặc 5) và một câu nhóm tự đánh giá. Không còn ô "…" trước khi chạy `python3 -m labkit --checkpoint-1`.
