@@ -1,13 +1,13 @@
 ma_tin,kenh,thoi_diem,noi_dung
 K001,tai_xe,2026-11-26 07:01,"Tài khoản ngân hàng nhận thu nhập: , chủ tài khoản Vũ Văn Tuấn."
 K002,khach_hang,2026-11-28 20:19,Gửi lại hóa đơn cho TK_EMAIL_9384bb9024 và TK_SDT_838269d83a.
-K003,khach_hang,2026-11-23 08:19,"Tài xế báo khách để quên ví, trong ví có thẻ ************0862 và căn cước ."
+K003,khach_hang,2026-11-23 08:19,"Tài xế báo khách để quên ví, trong ví có thẻ  và căn cước ."
 K004,khach_hang,2026-11-26 19:04,Em đổi email nhận hóa đơn sang TK_EMAIL_f1deadcc1e được không ạ?
 K005,khach_hang,2026-11-28 18:27,Chuyển tiền thưởng vào STK  Vietcombank giúp tài xế Đặng Thanh Dũng.
 K006,khach_hang,2026-11-27 10:24,"Tài xế biển số <BIEN_SO> đi sai đường, cước 50.000đ là quá cao."
 K007,tai_xe,2026-11-29 22:16,"Tài xế gửi CCCD số  để cập nhật hồ sơ, ảnh mặt trước đã tải lên."
-K008,tai_xe,2026-11-25 16:03,Thẻ ************9977 bị trừ hai lần cho chuyến CX48534.
-K009,khach_hang,2026-11-24 12:06,Thẻ **** **** **** 4802 bị trừ hai lần cho chuyến CX48475.
+K008,tai_xe,2026-11-25 16:03,Thẻ  bị trừ hai lần cho chuyến CX48534.
+K009,khach_hang,2026-11-24 12:06,Thẻ  bị trừ hai lần cho chuyến CX48475.
 K010,khach_hang,2026-11-29 12:01,"Tài xế gửi CCCD số  để cập nhật hồ sơ, ảnh mặt trước đã tải lên."
 K011,tai_xe,2026-11-24 08:44,Vui lòng gọi hotline CaseCo 1900 6868 nếu cần hỗ trợ thêm.
 K012,khach_hang,2026-11-28 18:25,"Mã giao dịch 2026318512360060 báo lỗi, khách đã thanh toán 116.000đ."
@@ -20,8 +20,8 @@ K018,khach_hang,2026-11-23 22:04,Anh Phan Minh Long phản ánh tài xế hút t
 K019,khach_hang,2026-11-24 16:22,Anh Vũ Thu Châu phản ánh tài xế hút thuốc trên xe <BIEN_SO>.
 K020,khach_hang,2026-11-24 19:17,"Khách Hoàng Bảo Trang gọi lại giúp em số TK_SDT_6fdb0b4f0b nhé, chuyến CX48454 bị hủy."
 K021,khach_hang,2026-11-25 08:37,"Chuyến CX48461 ngày 27/11/2026 đi 5,8 km, khách phàn nàn giá."
-K022,tai_xe,2026-11-25 22:44,Thẻ **** **** **** 6306 bị trừ hai lần cho chuyến CX48166.
-K023,khach_hang,2026-11-23 20:19,"Tài xế báo khách để quên ví, trong ví có thẻ ************3531 và căn cước ."
+K022,tai_xe,2026-11-25 22:44,Thẻ  bị trừ hai lần cho chuyến CX48166.
+K023,khach_hang,2026-11-23 20:19,"Tài xế báo khách để quên ví, trong ví có thẻ  và căn cước ."
 K024,khach_hang,2026-11-27 14:42,Em đổi email nhận hóa đơn sang TK_EMAIL_4e2ac0e287 được không ạ?
 K025,khach_hang,2026-11-26 19:53,"Đón tôi ở số 79 Võ Văn Tần, gọi TK_SDT_718341b698 khi tới."
 K026,tai_xe,2026-11-23 18:20,Chuyển tiền thưởng vào STK  Techcombank giúp tài xế Phạm Hoài Dũng.
@@ -61,7 +61,7 @@ K059,khach_hang,2026-11-23 20:31,Anh Dương Thanh Khoa phản ánh tài xế h�
 K060,tai_xe,2026-11-26 06:19,Em đổi email nhận hóa đơn sang TK_EMAIL_b2ec8689c4 được không ạ?
 K061,khach_hang,2026-11-28 13:11,"Tài xế gửi CCCD số  để cập nhật hồ sơ, ảnh mặt trước đã tải lên."
 K062,khach_hang,2026-11-27 12:00,"Tôi quên đồ trên xe <BIEN_SO>, liên hệ TK_SDT_79724c4166 giúp tôi."
-K063,khach_hang,2026-11-23 20:59,Thẻ **** **** **** 9027 bị trừ hai lần cho chuyến CX48863.
+K063,khach_hang,2026-11-23 20:59,Thẻ  bị trừ hai lần cho chuyến CX48863.
 K064,tai_xe,2026-11-23 10:05,"Mã giao dịch 2026218373577192 báo lỗi, khách đã thanh toán 110.000đ."
 K065,khach_hang,2026-11-29 21:04,"Tài xế biển số <BIEN_SO> đi sai đường, cước 161.000đ là quá cao."
 K066,khach_hang,2026-11-28 14:22,Giao hàng tới số 120 ngõ 41 Trần Hưng Đạo cho chị Vũ Văn Giang.
@@ -72,7 +72,7 @@ K070,khach_hang,2026-11-28 08:17,Chuyển tiền thưởng vào STK  VPBank giú
 K071,khach_hang,2026-11-26 08:55,Gửi lại hóa đơn cho TK_EMAIL_f935f4ac84 và TK_SDT_1933ac4c73.
 K072,khach_hang,2026-11-27 17:25,"Chào tổng đài, tôi là Lê Gia Dũng, số điện thoại TK_SDT_1ecc4c2308. Tài xế chưa tới điểm đón."
 K073,khach_hang,2026-11-24 18:50,Mã khuyến mãi FREE100 không dùng được lúc 14:00.
-K074,khach_hang,2026-11-29 13:12,"Tài xế báo khách để quên ví, trong ví có thẻ **** **** **** 7049 và căn cước ."
+K074,khach_hang,2026-11-29 13:12,"Tài xế báo khách để quên ví, trong ví có thẻ  và căn cước ."
 K075,tai_xe,2026-11-24 22:36,"Mã giao dịch 2026267052125962 báo lỗi, khách đã thanh toán 146.000đ."
 K076,khach_hang,2026-11-24 18:27,"Chào tổng đài, tôi là Vũ Đức Hạnh, số điện thoại TK_SDT_c2cd81887b. Tài xế chưa tới điểm đón."
 K077,khach_hang,2026-11-24 20:41,Vui lòng gọi hotline CaseCo 1900 6868 nếu cần hỗ trợ thêm.
@@ -81,7 +81,7 @@ K079,tai_xe,2026-11-29 17:18,Mã khuyến mãi TET2027 không dùng được lú
 K080,tai_xe,2026-11-24 16:48,"Mã giao dịch 2026112857431063 báo lỗi, khách đã thanh toán 100.000đ."
 K081,khach_hang,2026-11-25 09:00,"Tài xế biển số <BIEN_SO> đi sai đường, cước 106.000đ là quá cao."
 K082,khach_hang,2026-11-27 06:01,Mã khuyến mãi TET2027 không dùng được lúc 22:30.
-K083,khach_hang,2026-11-29 20:19,Thẻ **** **** **** 8712 bị trừ hai lần cho chuyến CX48291.
+K083,khach_hang,2026-11-29 20:19,Thẻ  bị trừ hai lần cho chuyến CX48291.
 K084,khach_hang,2026-11-27 18:57,"Chào tổng đài, tôi là Dương Minh Sơn, số điện thoại TK_SDT_2b2065874b. Tài xế chưa tới điểm đón."
 K085,khach_hang,2026-11-29 07:47,"Tài xế gửi CCCD số  để cập nhật hồ sơ, ảnh mặt trước đã tải lên."
 K086,khach_hang,2026-11-28 19:11,"Khách Huỳnh Ngọc Linh gọi lại giúp em số TK_SDT_c0946e4a73 nhé, chuyến CX48233 bị hủy."
@@ -91,12 +91,12 @@ K089,khach_hang,2026-11-28 12:31,"Đơn khiếu nại số 082990822124 đã đ�
 K090,tai_xe,2026-11-24 15:33,Chuyển tiền thưởng vào STK  BIDV giúp tài xế Võ Văn Hạnh.
 K091,tai_xe,2026-11-23 18:57,Em đổi email nhận hóa đơn sang TK_EMAIL_97a5257c36 được không ạ?
 K092,tai_xe,2026-11-26 07:51,"Khách Hoàng Thị Hải gọi lại giúp em số TK_SDT_3df264ee88 nhé, chuyến CX48060 bị hủy."
-K093,khach_hang,2026-11-25 06:08,"Tài xế báo khách để quên ví, trong ví có thẻ ************2338 và căn cước ."
+K093,khach_hang,2026-11-25 06:08,"Tài xế báo khách để quên ví, trong ví có thẻ  và căn cước ."
 K094,khach_hang,2026-11-27 20:22,"Đón tôi ở số 175 Cách Mạng Tháng Tám, gọi TK_SDT_4ed9984f56 khi tới."
 K095,tai_xe,2026-11-24 21:18,Chuyển tiền thưởng vào STK  ACB giúp tài xế Nguyễn Bảo Tuấn.
 K096,khach_hang,2026-11-27 16:14,Giao hàng tới số 151 ngõ 97 Kim Mã cho chị Phan Ngọc Vy.
 K097,khach_hang,2026-11-23 08:20,Chuyển tiền thưởng vào STK  MB giúp tài xế Phan Bảo Yến.
-K098,tai_xe,2026-11-24 21:57,Thẻ **** **** **** 7021 bị trừ hai lần cho chuyến CX48779.
+K098,tai_xe,2026-11-24 21:57,Thẻ  bị trừ hai lần cho chuyến CX48779.
 K099,tai_xe,2026-11-28 14:46,"Chào tổng đài, tôi là Đỗ Văn Châu, số điện thoại TK_SDT_20d92103d7. Tài xế chưa tới điểm đón."
 K100,khach_hang,2026-11-24 14:37,Anh Trần Thị Thảo phản ánh tài xế hút thuốc trên xe <BIEN_SO>.
 K101,khach_hang,2026-11-26 06:19,"Đơn khiếu nại số 019030842933 đã được tiếp nhận, mã hồ sơ nội bộ."
@@ -155,7 +155,7 @@ K153,tai_xe,2026-11-24 18:22,"Tài khoản ngân hàng nhận thu nhập: , ch�
 K154,khach_hang,2026-11-29 13:57,"Chuyến CX48510 ngày 23/11/2026 đi 21,6 km, khách phàn nàn giá."
 K155,khach_hang,2026-11-24 18:51,"Mã giao dịch 2026680479950782 báo lỗi, khách đã thanh toán 152.000đ."
 K156,khach_hang,2026-11-23 09:38,"Tài xế biển số <BIEN_SO> đi sai đường, cước 77.000đ là quá cao."
-K157,khach_hang,2026-11-27 20:31,Thẻ ************8022 bị trừ hai lần cho chuyến CX48128.
+K157,khach_hang,2026-11-27 20:31,Thẻ  bị trừ hai lần cho chuyến CX48128.
 K158,khach_hang,2026-11-23 08:58,"Tài xế gửi CCCD số  để cập nhật hồ sơ, ảnh mặt trước đã tải lên."
 K159,khach_hang,2026-11-27 12:58,Gửi lại hóa đơn cho TK_EMAIL_c1d1bdaf49 và TK_SDT_a448fb4a84.
 K160,khach_hang,2026-11-29 11:20,Em đổi email nhận hóa đơn sang TK_EMAIL_8b8b7f4115 được không ạ?
@@ -165,8 +165,8 @@ K163,tai_xe,2026-11-26 14:49,"Chuyến CX48958 ngày 24/11/2026 đi 19,5 km, kh�
 K164,tai_xe,2026-11-25 21:04,Chuyển tiền thưởng vào STK  BIDV giúp tài xế Đặng Ngọc Long.
 K165,khach_hang,2026-11-26 09:05,Em đổi email nhận hóa đơn sang TK_EMAIL_f195ce8362 được không ạ?
 K166,khach_hang,2026-11-24 11:20,Em đổi email nhận hóa đơn sang TK_EMAIL_6e0ca0c916 được không ạ?
-K167,khach_hang,2026-11-29 22:27,"Tài xế báo khách để quên ví, trong ví có thẻ ************1627 và căn cước ."
-K168,tai_xe,2026-11-23 09:51,"Tài xế báo khách để quên ví, trong ví có thẻ ************7964 và căn cước ."
+K167,khach_hang,2026-11-29 22:27,"Tài xế báo khách để quên ví, trong ví có thẻ  và căn cước ."
+K168,tai_xe,2026-11-23 09:51,"Tài xế báo khách để quên ví, trong ví có thẻ  và căn cước ."
 K169,khach_hang,2026-11-28 09:44,Gửi lại hóa đơn cho TK_EMAIL_c1bc5ce9b6 và TK_SDT_71e4d1aba5.
 K170,khach_hang,2026-11-27 18:57,Mã khuyến mãi TET2027 không dùng được lúc 20:45.
 K171,khach_hang,2026-11-28 21:24,"Tài xế gửi CCCD số  để cập nhật hồ sơ, ảnh mặt trước đã tải lên."

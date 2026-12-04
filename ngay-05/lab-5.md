@@ -18,14 +18,14 @@
 
 | Loại | Toán tử trong `chinh-sach-che.json` | Người nhận bản đã che | Vì sao chọn toán tử này |
 |---|---|---|---|
-| SDT | `token` | Nhà khoa học dữ liệu | Cần nối chat với chuyến theo khách mà không thấy số thật; token giữ cùng một giá trị cho cùng một số. |
-| CCCD | `xoa` | Mọi người nhận bản đã che | Không bên nào dùng bản đã che cần số căn cước; xóa là an toàn nhất. |
-| STK | `xoa` | Mọi người nhận bản đã che | Phân tích chat không cần số tài khoản; lộ là có thể bị chiếm đoạt tiền. |
-| THE | `che:4` | Tổng đài viên | Chỉ cần 4 số cuối để đối chiếu với khách, không cần đủ số thẻ. |
-| HO_TEN | `thay:<HO_TEN>` | Nhà khoa học dữ liệu, trợ lý AI | Chỉ cần biết ở đó có một tên người. Hiện nhóm chưa có bộ nhận diện HO_TEN nên tên chưa bị che trong bản kiểm. |
+| SDT | `token` | Nhà khoa học dữ liệu (người nhận duy nhất của bản xuất) | Cần nối chat với chuyến theo khách mà không thấy số thật; token giữ cùng một giá trị cho cùng một số. |
+| CCCD | `xoa` | Nhà khoa học dữ liệu | Không bên nào dùng bản đã che cần số căn cước; xóa là an toàn nhất. |
+| STK | `xoa` | Nhà khoa học dữ liệu | Phân tích chat không cần số tài khoản; lộ là có thể bị chiếm đoạt tiền. |
+| THE | `xoa` | Nhà khoa học dữ liệu | Bản xuất phục vụ phân tích, không cần cả bốn số cuối thẻ; xóa hẳn để giảm rủi ro. Tổng đài viên không nhận bản này mà tra số thật qua ticket. |
+| HO_TEN | `thay:<HO_TEN>` | Nhà khoa học dữ liệu | Chỉ cần biết ở đó có một tên người. Hiện nhóm chưa có bộ nhận diện HO_TEN nên tên chưa bị che trong bản kiểm. |
 
 - Nhà khoa học dữ liệu cần nối chat với chuyến theo khách mà không thấy số điện thoại. Toán tử nào làm được, và vì sao `thay` không làm được: `token`. Token là HMAC-SHA256 có khóa, nên cùng một số luôn ra cùng một mã, nối bảng được. `thay` đổi mọi số thành cùng một nhãn như `<SDT>`, nên không phân biệt được khách này với khách khác để nối.
-- Ai giữ khóa `CASECO_KHOA_TOKEN` (không phải người nhận dữ liệu), và nhân viên tổng đài được thấy số thật trong trường hợp nào: Khóa do người giữ khóa độc lập với người nhận (chức danh cụ thể nhóm cần xác nhận), đặt trong biến môi trường, không ghi vào file. Tổng đài viên làm việc trên bản đã che và chỉ thấy số thật khi khách mở một yêu cầu hỗ trợ (có ticket).
+- Ai giữ khóa `CASECO_KHOA_TOKEN` (không phải người nhận dữ liệu), và nhân viên tổng đài được thấy số thật trong trường hợp nào: Khóa do một người giữ khóa độc lập với người nhận (chức danh nhóm cần xác nhận), đặt trong biến môi trường `CASECO_KHOA_TOKEN`, không ghi vào file hay commit. Nhóm chưa dùng mã phiên bản khóa; khi đổi khóa, token cũ không còn khớp. Giá trị được token hóa đúng như văn bản khớp trong chat, chưa chuẩn hóa thêm (ví dụ `0912 345 678` và `0912345678` ra hai token khác nhau). Tổng đài viên làm việc trên bản đã che và chỉ thấy số thật khi khách mở một yêu cầu hỗ trợ (có ticket).
 - Bản `ket-qua/chat_kiem_da_che.csv` có được dán vào trợ lý AI công cộng không? Trả lời theo lớp dữ liệu của bản đã che: Chưa nên. Bản đã che còn token, vẫn là dữ liệu giả danh hóa chứ chưa ẩn danh, và tên người chưa được che. Chỉ dán khi đã che hết và lớp dữ liệu của bản đó người nhận được phép xem.
 
 ## Chặng 3 · Ma trận truy cập trên 10 yêu cầu
