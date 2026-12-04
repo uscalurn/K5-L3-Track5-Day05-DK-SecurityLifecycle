@@ -1,21 +1,21 @@
 bang,cot,lop,dlcn,can_cu,owner
-hanh_khach,ho_ten,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): định danh hành khách,Trưởng bộ phận Vận hành hành khách
-hanh_khach,so_dien_thoai,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): liên lạc cá nhân,Trưởng bộ phận Vận hành hành khách
-hanh_khach,email,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): liên lạc cá nhân,Trưởng bộ phận Vận hành hành khách
-hanh_khach,ngay_sinh,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): thông tin cá nhân,Trưởng bộ phận Vận hành hành khách
-hanh_khach,dong_y_tiep_thi,NOI_BO,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): ghi nhận sự đồng ý của chủ thể; câu hỏi cho Pháp chế: điều nào quy định lưu bằng chứng đồng ý,Trưởng bộ phận Marketing
-chuyen_di,diem_don_vi_do_kinh_do,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 (dữ liệu cá nhân nhạy cảm): vị trí cá nhân; câu hỏi cho Pháp chế: tọa độ điểm đón có thuộc dữ liệu vị trí nhạy cảm không,Trưởng bộ phận Vận hành chuyến đi
-chuyen_di,lich_su_chuyen,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 (dữ liệu cá nhân nhạy cảm): lịch sử di chuyển lộ thói quen cá nhân; câu hỏi cho Pháp chế: xác nhận điều khoản,Trưởng bộ phận Vận hành chuyến đi
-chuyen_di,gia_cuoc_vnd,NOI_BO,co_ban,"Giá cước gắn mã chuyến, mã chuyến liên kết được với hành khách nên coi là liên quan tới cá nhân (Nghị định 356/2025/NĐ-CP Điều 3); chỉ xem là không phải dữ liệu cá nhân nếu dùng ở dạng tổng hợp đã tách định danh; câu hỏi cho Pháp chế: xác nhận",Trưởng bộ phận Tài chính
-thanh_toan,so_the_token,MAT,co_ban,"Nghị định 356/2025/NĐ-CP Điều 3; token vẫn liên kết được với người qua cổng thanh toán (giả danh hóa, chưa ẩn danh) nên không coi là hết dữ liệu cá nhân; câu hỏi cho Pháp chế: token có thuộc dữ liệu tài chính nhạy cảm không",Trưởng bộ phận Thanh toán
-thanh_toan,so_the_4_so_cuoi,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3; chỉ 4 số cuối nhưng ghép với hành khách vẫn định danh được; câu hỏi cho Pháp chế: có coi là thông tin thẻ nhạy cảm không,Trưởng bộ phận Thanh toán
-tai_xe,so_cccd,HAN_CHE,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): số định danh; rò rỉ gây giả mạo danh tính nên xếp HAN_CHE theo mức tác hại,Trưởng bộ phận Quản lý tài xế
-tai_xe,anh_cccd,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP khoản 1 Điều 4 điểm i (ảnh căn cước, theo Handout 13); câu hỏi cho Pháp chế: xác nhận điểm i áp dụng cho ảnh eKYC tài xế",Trưởng bộ phận Quản lý tài xế
-tai_xe,anh_khuon_mat,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP khoản 1 Điều 4 điểm đ (dữ liệu sinh trắc học khuôn mặt, theo Handout 13); câu hỏi cho Pháp chế: xác nhận phạm vi áp dụng",Trưởng bộ phận Quản lý tài xế
-tai_xe,bien_so_xe,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): gắn với tài xế cụ thể,Trưởng bộ phận Quản lý tài xế
-tai_xe,so_tai_khoan_ngan_hang,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 (dữ liệu cá nhân nhạy cảm): thông tin tài khoản ngân hàng; câu hỏi cho Pháp chế: xác nhận điều khoản,Trưởng bộ phận Tài chính
-tai_xe,khai_bao_suc_khoe,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 (dữ liệu cá nhân nhạy cảm): thông tin sức khỏe,Trưởng bộ phận Quản lý tài xế
-tai_xe,diem_danh_gia,NOI_BO,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): đánh giá gắn với tài xế cụ thể; chỉ dùng nội bộ,Trưởng bộ phận Quản lý tài xế
-ho_tro,noi_dung_chat,HAN_CHE,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): chat tự do có thể chứa CCCD thẻ địa chỉ nên xếp theo mức nặng nhất; câu hỏi cho Pháp chế: có coi là nhạy cảm không,Trưởng bộ phận Chăm sóc khách hàng
-bao_cao,doanh_thu_theo_kenh_tuan,NOI_BO,khong,Số liệu tổng hợp không có dữ liệu cá nhân; chưa công bố,Trưởng bộ phận Tài chính
-cong_ty,bang_gia_cong_bo,CONG_KHAI,khong,Đã công bố trên website công ty,Trưởng bộ phận Kinh doanh
+hanh_khach,ho_ten,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): định danh hành khách,Giám đốc Vận hành
+hanh_khach,so_dien_thoai,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): liên lạc cá nhân,Giám đốc Vận hành
+hanh_khach,email,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): liên lạc cá nhân,Giám đốc Vận hành
+hanh_khach,ngay_sinh,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): thông tin cá nhân,Giám đốc Vận hành
+hanh_khach,dong_y_tiep_thi,NOI_BO,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): ghi nhận sự đồng ý của chủ thể; câu hỏi cho Pháp chế: điều nào quy định lưu bằng chứng đồng ý,Giám đốc Marketing
+chuyen_di,diem_don_vi_do_kinh_do,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 (dữ liệu cá nhân nhạy cảm): vị trí cá nhân; câu hỏi cho Pháp chế: tọa độ điểm đón có thuộc dữ liệu vị trí nhạy cảm không,Giám đốc Vận hành
+chuyen_di,lich_su_chuyen,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 (dữ liệu cá nhân nhạy cảm): lịch sử di chuyển lộ thói quen cá nhân; câu hỏi cho Pháp chế: xác nhận điều khoản,Giám đốc Vận hành
+chuyen_di,gia_cuoc_vnd,NOI_BO,co_ban,"Giá cước gắn mã chuyến, mã chuyến liên kết được với hành khách nên coi là liên quan tới cá nhân (Nghị định 356/2025/NĐ-CP Điều 3); chỉ xem là không phải dữ liệu cá nhân nếu dùng ở dạng tổng hợp đã tách định danh; câu hỏi cho Pháp chế: xác nhận",Giám đốc Vận hành
+thanh_toan,so_the_token,MAT,co_ban,"Nghị định 356/2025/NĐ-CP Điều 3; token vẫn liên kết được với người qua cổng thanh toán (giả danh hóa, chưa ẩn danh) nên không coi là hết dữ liệu cá nhân; câu hỏi cho Pháp chế: token có thuộc dữ liệu tài chính nhạy cảm không",Giám đốc Tài chính
+thanh_toan,so_the_4_so_cuoi,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3; chỉ 4 số cuối nhưng ghép với hành khách vẫn định danh được; câu hỏi cho Pháp chế: có coi là thông tin thẻ nhạy cảm không,Giám đốc Tài chính
+tai_xe,so_cccd,HAN_CHE,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): số định danh; rò rỉ gây giả mạo danh tính nên xếp HAN_CHE theo mức tác hại,Trưởng phòng Quản lý tài xế
+tai_xe,anh_cccd,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP khoản 1 Điều 4 điểm i (ảnh căn cước, theo Handout 13); câu hỏi cho Pháp chế: xác nhận điểm i áp dụng cho ảnh eKYC tài xế",Trưởng phòng Quản lý tài xế
+tai_xe,anh_khuon_mat,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP khoản 1 Điều 4 điểm đ (dữ liệu sinh trắc học khuôn mặt, theo Handout 13); câu hỏi cho Pháp chế: xác nhận phạm vi áp dụng",Trưởng phòng Quản lý tài xế
+tai_xe,bien_so_xe,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): gắn với tài xế cụ thể,Trưởng phòng Quản lý tài xế
+tai_xe,so_tai_khoan_ngan_hang,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 (dữ liệu cá nhân nhạy cảm): thông tin tài khoản ngân hàng; câu hỏi cho Pháp chế: xác nhận điều khoản,Giám đốc Tài chính
+tai_xe,khai_bao_suc_khoe,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 (dữ liệu cá nhân nhạy cảm): thông tin sức khỏe,Trưởng phòng Quản lý tài xế
+tai_xe,diem_danh_gia,NOI_BO,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): đánh giá gắn với tài xế cụ thể; chỉ dùng nội bộ,Trưởng phòng Quản lý tài xế
+ho_tro,noi_dung_chat,HAN_CHE,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản): chat tự do có thể chứa CCCD thẻ địa chỉ nên xếp theo mức nặng nhất; câu hỏi cho Pháp chế: có coi là nhạy cảm không,Giám đốc Vận hành
+bao_cao,doanh_thu_theo_kenh_tuan,NOI_BO,khong,Số liệu tổng hợp không có dữ liệu cá nhân; chưa công bố,Giám đốc Tài chính
+cong_ty,bang_gia_cong_bo,CONG_KHAI,khong,Đã công bố trên website công ty,Giám đốc Vận hành
