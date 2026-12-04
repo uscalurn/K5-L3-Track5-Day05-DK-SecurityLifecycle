@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 05
 
-- **Tên nhóm** DK
-- **Lớp** K5-L3-Track 5
-- **Nhóm chấm chéo Checkpoint 1 của chúng tôi**
+- **Tên nhóm:** DK
+- **Lớp:** K5-L3-Track 5
+- **Nhóm chấm chéo Checkpoint 1 của chúng tôi:**
 
 ## Thành viên
 
@@ -10,9 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | uscalurn | Nguyễn Minh Nhân | 2A202603723 | |
-| 2 | BSFactor | Nguyễn Nam Khánh | 2A202603871 | |
-| 3 | nguyenvantung04 | Nguyễn Văn Tùng | 2A202603471 | |
+| 1 | uscalurn | Nguyễn Minh Nhân | 2A202603723 | Chu trình 3: bảo vệ và vòng đời dữ liệu; Chặng 3: kiểm tra và tối ưu ma trận truy cập; Chặng 4: xây dựng lịch lưu giữ, kiểm tra giữ pháp lý; hoàn thiện kết luận và chạy checker Lab 5. |
+| 2 | BSFactor | Nguyễn Nam Khánh | 2A202603871 | Chu trình 1: phân loại 20 trường dữ liệu; Chu trình 2: xây dựng ma trận truy cập; Chặng 1: nhận diện PII; Chặng 2: che dữ liệu và xuất kết quả. |
+| 3 | nguyenvantung04 | Nguyễn Văn Tùng | 2A202603471 | Tổng hợp kết quả Ngày 2–5, hoàn thiện Charter v0, đối chiếu Owner và hoàn thành Checkpoint 1. |
 
 ## Vai trong ba chu trình và Lab 5
 
@@ -20,16 +20,26 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON), **Ngư
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · phân loại | | | |
-| Chu trình 2 · truy cập | | | |
-| Chu trình 3 · bảo vệ và vòng đời | | | |
-| Lab 5 | | | |
+| Chu trình 1 · phân loại | @BSFactor | @nguyenvantung04 | @uscalurn |
+| Chu trình 2 · truy cập | @BSFactor | @uscalurn | @nguyenvantung04 |
+| Chu trình 3 · bảo vệ và vòng đời | @uscalurn | @nguyenvantung04 | @BSFactor |
+| Lab 5 | @BSFactor | @nguyenvantung04 | @uscalurn |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @uscalurn
+
+- Việc đã làm: Xây dựng lịch lưu giữ cho 10 tập dữ liệu; kiểm tra 10 yêu cầu truy cập Y01–Y10, tối ưu ma trận theo nguyên tắc quyền tối thiểu và điều kiện truy cập; kiểm tra thời hạn lưu giữ và lệnh giữ pháp lý; hoàn thiện Chặng 3, Chặng 4 và kết luận trong `ngay-05/lab-5.md`. Chạy kiểm tra và xác nhận `python -m labkit` báo "Sẵn sàng nộp".
+- Điều học được: Kiểm soát truy cập cần kết hợp RBAC, ABAC và trách nhiệm nghiệp vụ. Việc từ chối truy cập ngoài ca không được làm gián đoạn quá trình phục vụ khách hàng. Chính sách lưu giữ phải cân bằng mục đích sử dụng, nghĩa vụ pháp lý và nguyên tắc tối thiểu hóa dữ liệu; lệnh giữ pháp lý được ưu tiên hơn lịch xóa thông thường.
+
+### @BSFactor
+
+- Việc đã làm:
+- Điều học được:
+
+### @nguyenvantung04
 
 - Việc đã làm:
 - Điều học được:
