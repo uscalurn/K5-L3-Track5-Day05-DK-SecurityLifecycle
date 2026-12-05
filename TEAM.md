@@ -36,8 +36,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @BSFactor
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phân loại 20 trường dữ liệu và xây dựng ma trận truy cập cho bốn vai trò. Cập nhật bộ nhận diện dữ liệu cá nhân trên tập chat dev và ghi lại kết quả ở Chặng 1. Ở Chặng 2, cấu hình chính sách che dữ liệu và xuất `ket-qua/chat_kiem_da_che.csv` cho nhà khoa học dữ liệu.
+- Điều học được: Ngữ cảnh giúp phân biệt số tài khoản với mã giao dịch có cùng độ dài. Khi che dữ liệu, mục đích sử dụng quyết định trường nào cần giữ lại. Token hóa số điện thoại vẫn cho phép nối chat với chuyến đi, còn số thẻ có thể xóa vì bản phân tích không cần đến.
 
 ### @nguyenvantung04
 
